@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`summarizeTasks возвращает корректную сводку и совпадает со снимком 1`] = `
+{
+  "active": 2,
+  "done": 1,
+  "titles": [
+    "Написать код",
+    "Покрыть тестами",
+    "Настроить CI",
+  ],
+  "total": 3,
+}
+`;
